@@ -1,0 +1,2059 @@
+{
+ "updated": "2026-12-13",
+ "rest_days": [
+  "26.12",
+  "2.1",
+  "9.1",
+  "16.1",
+  "23.1"
+ ],
+ "proposals": [
+  {
+   "id": 1,
+   "name": "המסע הגדול בקמפר",
+   "emoji": "🚐",
+   "tagline": "ישנים ברכב, עוצרים איפה שיפה, הקרטרה + שבוע אגמים בארגנטינה עד פוקון",
+   "for_who": "הכי חופש. יקר על הרכב, חוסך על לינה",
+   "car": {
+    "main": "camper_yeti_nomad",
+    "alts": [
+     "camper_andes",
+     "camper_jb_4x4",
+     "camper_jb_van"
+    ],
+    "pickup": "קויאייקה",
+    "dropoff": "פוארטו ורס (בסיס Yeti), ואז אוטובוס לפוקון",
+    "days": 20,
+    "why": "Yeti היחידה שמצאתי עם איסוף בקויאייקה. ישנים 3 בקמפר + 1 באוהל"
+   },
+   "route": "loop דרום + צפון בקרטרה → ארגנטינה (לוס אלרסס, בולסון, ברילוצ'ה) → קרדנל סמורה → פוארטו ורס → אוטובוס לפוקון",
+   "borders": [
+    "b_antiguos",
+    "b_futa",
+    "b_mamuil"
+   ],
+   "itinerary": [
+    {
+     "date": "20.12 א'",
+     "place": "אושוואיה → קלפטה",
+     "plan": "אוטובוס לילה/יום ~17.5 שעות דרך ריו גאייגוס (חוצים את צ'ילה פעמיים)",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "21-23.12",
+     "place": "אל קלפטה",
+     "plan": "פריטו מורנו יום אחד, קניות ציוד, ברים קטנים בעיר",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "24.12 ה'",
+     "place": "קלפטה → אל צ'אלטן",
+     "plan": "אוטובוס 3 שעות",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "25.12 ו'",
+     "place": "אל צ'אלטן",
+     "plan": "לגונה טורה (רגוע), מגיעים לפני שבת",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "26.12 ש'",
+     "place": "אל צ'אלטן",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0,
+     "rest": true
+    },
+    {
+     "date": "27-30.12",
+     "place": "אל צ'אלטן",
+     "plan": "טרק 2-3 ימים (לופ טורה-פואינסנו-לוס טרס) או ימי יום + רכיבת סוסים",
+     "sleep": [
+      "camp",
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "31.12 ה'",
+     "place": "אל צ'אלטן",
+     "plan": "סילבסטר! ברים ומסיבות בכפר, מטיילים מכל העולם",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "1.1 ו'",
+     "place": "אל צ'אלטן",
+     "plan": "התאוששות, קניות אוכל לשבת",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "2.1 ש'",
+     "place": "אל צ'אלטן",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0,
+     "rest": true
+    },
+    {
+     "date": "3.1 א'",
+     "place": "צ'אלטן → לוס אנטיגואוס",
+     "plan": "אוטובוס על רוטה 40 (~11 שעות). ישנים בכפר הדובדבנים",
+     "sleep": [
+      "hostel",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "4.1 ב'",
+     "place": "צ'ילה צ'יקו → פוארטו איבניז → קויאייקה",
+     "plan": "חוצים ברגל/מונית לצ'ילה, מעבורת נוסעים זולה על אגם גנרל קררה, שאטל לקויאייקה",
+     "sleep": [
+      "hostel",
+      "cabana"
+     ],
+     "km": 0
+    },
+    {
+     "date": "5.1 ג'",
+     "place": "קויאייקה → וייה סרו קסטיו",
+     "plan": "אוספים רכב, סופר גדול, דלק מלא. 95 ק\"מ",
+     "km": 95,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "6.1 ד'",
+     "place": "סרו קסטיו",
+     "plan": "לגונה סרו קסטיו ביום (או מתחילים את הסרקיט של 4 ימים)",
+     "km": 0,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "7.1 ה'",
+     "place": "→ פוארטו ריו טרנקילו",
+     "plan": "כביש על שפת אגם גנרל קררה, 125 ק\"מ",
+     "km": 125,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "8.1 ו'",
+     "place": "ריו טרנקילו",
+     "plan": "מערות השיש בבוקר, תצפית קרחון אקספלורדורס, מתארגנים לשבת",
+     "km": 150,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "9.1 ש'",
+     "place": "ריו טרנקילו",
+     "plan": "יום מנוחה, בלי נסיעה על שפת האגם",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "10.1 א'",
+     "place": "→ פוארטו ברטרנד → קוקרן",
+     "plan": "ראפטינג בריו בייקר, מפגש הנהרות בייקר-נף",
+     "km": 120,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "11.1 ב'",
+     "place": "→ קלטה טורטל",
+     "plan": "כפר על כלונסאות בלי כבישים, הולכים על המדרכות מעץ",
+     "km": 125,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "12.1 ג'",
+     "place": "→ פארק פטגוניה (עמק צ'קבוקו)",
+     "plan": "קמפינג West Winds, גואנקו",
+     "km": 145,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "13.1 ד'",
+     "place": "פארק פטגוניה",
+     "plan": "לגונס אלטס או שביל קצר",
+     "km": 0,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "14.1 ה'",
+     "place": "→ קויאייקה",
+     "plan": "יום נסיעה ארוך צפונה (~380 ק\"מ), ערב בבר בעיר",
+     "km": 380,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "15.1 ו'",
+     "place": "→ פויוואפי",
+     "plan": "225 ק\"מ, מגיעים לפני שבת לפיורד",
+     "km": 225,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "16.1 ש'",
+     "place": "פויוואפי",
+     "plan": "יום מנוחה, בלי נסיעה, מעיינות חמים במוצ\"ש",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "17.1 א'",
+     "place": "קואלט → פוטאלפו",
+     "plan": "הקרחון התלוי בבוקר, נוסעים לפוטאלפו",
+     "km": 230,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "18.1 ב'",
+     "place": "פוטאלפו",
+     "plan": "ראפטינג Bridge to Bridge (או קיאק רגוע)",
+     "km": 0,
+     "sleep": [
+      "camper_bed",
+      "wild"
+     ]
+    },
+    {
+     "date": "19.1 ג'",
+     "place": "→ טרבלין / פארק לוס אלרסס",
+     "plan": "חוצים לארגנטינה במעבר פוטאלפו, אגמים ועצים בני 2,600 שנה",
+     "km": 120,
+     "sleep": [
+      "camper_bed",
+      "camp"
+     ]
+    },
+    {
+     "date": "20.1 ד'",
+     "place": "→ אל בולסון",
+     "plan": "עיר היפית, שוק אומנים, בירה מקומית",
+     "km": 170,
+     "sleep": [
+      "camper_bed",
+      "camp"
+     ]
+    },
+    {
+     "date": "21.1 ה'",
+     "place": "→ ברילוצ'ה",
+     "plan": "סירקויטו צ'יקו, בירה בסרו קטדרל",
+     "km": 120,
+     "sleep": [
+      "camper_bed",
+      "camp"
+     ]
+    },
+    {
+     "date": "22.1 ו'",
+     "place": "→ דרך 7 האגמים → סן מרטין דה לוס אנדס",
+     "plan": "אחד הכבישים היפים בארגנטינה, מגיעים לפני שבת",
+     "km": 190,
+     "sleep": [
+      "camper_bed",
+      "camp"
+     ]
+    },
+    {
+     "date": "23.1 ש'",
+     "place": "סן מרטין דה לוס אנדס",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "camper_bed",
+      "camp"
+     ]
+    },
+    {
+     "date": "24.1 א'",
+     "place": "→ פוקון",
+     "plan": "מעבר מאמויל מלאל מתחת להר לנין, מחזירים רכב (פוקון/טמוקו)",
+     "km": 170,
+     "sleep": [
+      "camper_bed",
+      "camp"
+     ]
+    }
+   ],
+   "treks": {
+    "1d": [
+     "t_tres",
+     "t_colgante",
+     "t_castillo_day"
+    ],
+    "2-3d": [
+     "t_chalten_loop",
+     "t_patagonia_park"
+    ],
+    "4d": [
+     "t_castillo_circuit"
+    ]
+   },
+   "extreme": [
+    "x_marble",
+    "x_baker",
+    "x_futa",
+    "x_puyuhuapi_hot"
+   ],
+   "lodging_mix": "קמפר/פראי רוב הלילות, קמפינג מסודר פעם ב-3 לילות בשביל מקלחת",
+   "costs": [
+    {
+     "ref": "bus_ush_fte",
+     "kind": "pp"
+    },
+    {
+     "ref": "bus_fte_chalten",
+     "kind": "pp"
+    },
+    {
+     "ref": "hostel_fte_chalten",
+     "kind": "night",
+     "n": 10
+    },
+    {
+     "ref": "camp",
+     "kind": "night",
+     "n": 3
+    },
+    {
+     "ref": "x_moreno",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_chalten_loop",
+     "kind": "pp"
+    },
+    {
+     "ref": "gear_rent_chalten",
+     "kind": "gear_days",
+     "n": 3
+    },
+    {
+     "ref": "bus_chalten_antiguos",
+     "kind": "pp"
+    },
+    {
+     "ref": "hostel",
+     "kind": "night",
+     "n": 2
+    },
+    {
+     "ref": "ferry_chilechico_pax",
+     "kind": "pp"
+    },
+    {
+     "ref": "shuttle_ibanez_coy",
+     "kind": "pp"
+    },
+    {
+     "ref": "camper_yeti_nomad",
+     "kind": "car_days",
+     "n": 20
+    },
+    {
+     "ref": "oneway_chile",
+     "kind": "group",
+     "label": "החזרה בפוארטו ורס (לבקש מחיר)"
+    },
+    {
+     "ref": "ar_permit_cl_car",
+     "kind": "group"
+    },
+    {
+     "ref": "fuel",
+     "kind": "fuel",
+     "car": "camper_yeti_nomad",
+     "km_cl": 1900,
+     "km_ar": 800
+    },
+    {
+     "ref": "camper_bed",
+     "kind": "night",
+     "n": 14
+    },
+    {
+     "ref": "camp",
+     "kind": "night",
+     "n": 6
+    },
+    {
+     "ref": "gear_camper",
+     "kind": "pp"
+    },
+    {
+     "ref": "bus_pmc_pucon",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_marble",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_baker",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_futa",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_puyuhuapi_hot",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_colgante",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_castillo_day",
+     "kind": "pp"
+    }
+   ],
+   "pros": [
+    "אין לחץ למצוא לינה כל ערב",
+    "חוסכים על לינה וזמן",
+    "החוויה הכי 'רוד טריפ'"
+   ],
+   "cons": [
+    "רכב 3 ישנים, הרביעי באוהל",
+    "קמפר רחב ומתנדנד בחצץ וברוח",
+    "מחיר ינואר ו-one way רק בהצעה"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "SUV ואוהלים — הכי שווה",
+   "emoji": "⛺",
+   "recommended": true,
+   "tagline": "SUV זול מקויאייקה, אוהלים שקונים פעם אחת, אותו מסלול גדול עד פוקון",
+   "for_who": "ההמלצה שלי: הכי הרבה חוויה לכסף, גמיש ורגוע",
+   "car": {
+    "main": "suv_mitta_coy",
+    "alts": [
+     "pickup_keddy_coy",
+     "suv_big_coy",
+     "van_coy"
+    ],
+    "pickup": "קויאייקה (Mitta / Keddy / Europcar / Sixt / Budget / Recasur)",
+    "dropoff": "פוקון או טמוקו (לוודא שהחברה מקבלת)",
+    "days": 20,
+    "why": "Creta ב-34$ ליום עכשיו. 4 אנשים + ציוד צפוף, אז גגון או לקחת פיקאפ (65-99$)"
+   },
+   "route": "loop דרום + צפון בקרטרה → ארגנטינה דרך 7 האגמים → פוקון",
+   "borders": [
+    "b_antiguos",
+    "b_futa",
+    "b_mamuil"
+   ],
+   "itinerary": [
+    {
+     "date": "20.12 א'",
+     "place": "אושוואיה → קלפטה",
+     "plan": "אוטובוס לילה/יום ~17.5 שעות דרך ריו גאייגוס (חוצים את צ'ילה פעמיים)",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "21-23.12",
+     "place": "אל קלפטה",
+     "plan": "פריטו מורנו יום אחד, קניות ציוד, ברים קטנים בעיר",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "24.12 ה'",
+     "place": "קלפטה → אל צ'אלטן",
+     "plan": "אוטובוס 3 שעות",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "25.12 ו'",
+     "place": "אל צ'אלטן",
+     "plan": "לגונה טורה (רגוע), מגיעים לפני שבת",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "26.12 ש'",
+     "place": "אל צ'אלטן",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0,
+     "rest": true
+    },
+    {
+     "date": "27-30.12",
+     "place": "אל צ'אלטן",
+     "plan": "טרק 2-3 ימים (לופ טורה-פואינסנו-לוס טרס) או ימי יום + רכיבת סוסים",
+     "sleep": [
+      "camp",
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "31.12 ה'",
+     "place": "אל צ'אלטן",
+     "plan": "סילבסטר! ברים ומסיבות בכפר, מטיילים מכל העולם",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "1.1 ו'",
+     "place": "אל צ'אלטן",
+     "plan": "התאוששות, קניות אוכל לשבת",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "2.1 ש'",
+     "place": "אל צ'אלטן",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0,
+     "rest": true
+    },
+    {
+     "date": "3.1 א'",
+     "place": "צ'אלטן → לוס אנטיגואוס",
+     "plan": "אוטובוס על רוטה 40 (~11 שעות). ישנים בכפר הדובדבנים",
+     "sleep": [
+      "hostel",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "4.1 ב'",
+     "place": "צ'ילה צ'יקו → פוארטו איבניז → קויאייקה",
+     "plan": "חוצים ברגל/מונית לצ'ילה, מעבורת נוסעים זולה על אגם גנרל קררה, שאטל לקויאייקה",
+     "sleep": [
+      "hostel",
+      "cabana"
+     ],
+     "km": 0
+    },
+    {
+     "date": "5.1 ג'",
+     "place": "קויאייקה → וייה סרו קסטיו",
+     "plan": "אוספים רכב, סופר גדול, דלק מלא. 95 ק\"מ",
+     "km": 95,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "6.1 ד'",
+     "place": "סרו קסטיו",
+     "plan": "לגונה סרו קסטיו ביום (או מתחילים את הסרקיט של 4 ימים)",
+     "km": 0,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "7.1 ה'",
+     "place": "→ פוארטו ריו טרנקילו",
+     "plan": "כביש על שפת אגם גנרל קררה, 125 ק\"מ",
+     "km": 125,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "8.1 ו'",
+     "place": "ריו טרנקילו",
+     "plan": "מערות השיש בבוקר, תצפית קרחון אקספלורדורס, מתארגנים לשבת",
+     "km": 150,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "9.1 ש'",
+     "place": "ריו טרנקילו",
+     "plan": "יום מנוחה, בלי נסיעה על שפת האגם",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "10.1 א'",
+     "place": "→ פוארטו ברטרנד → קוקרן",
+     "plan": "ראפטינג בריו בייקר, מפגש הנהרות בייקר-נף",
+     "km": 120,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "11.1 ב'",
+     "place": "→ קלטה טורטל",
+     "plan": "כפר על כלונסאות בלי כבישים, הולכים על המדרכות מעץ",
+     "km": 125,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "12.1 ג'",
+     "place": "→ פארק פטגוניה (עמק צ'קבוקו)",
+     "plan": "קמפינג West Winds, גואנקו",
+     "km": 145,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "13.1 ד'",
+     "place": "פארק פטגוניה",
+     "plan": "לגונס אלטס או שביל קצר",
+     "km": 0,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "14.1 ה'",
+     "place": "→ קויאייקה",
+     "plan": "יום נסיעה ארוך צפונה (~380 ק\"מ), ערב בבר בעיר",
+     "km": 380,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "15.1 ו'",
+     "place": "→ פויוואפי",
+     "plan": "225 ק\"מ, מגיעים לפני שבת לפיורד",
+     "km": 225,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "16.1 ש'",
+     "place": "פויוואפי",
+     "plan": "יום מנוחה, בלי נסיעה, מעיינות חמים במוצ\"ש",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "17.1 א'",
+     "place": "קואלט → פוטאלפו",
+     "plan": "הקרחון התלוי בבוקר, נוסעים לפוטאלפו",
+     "km": 230,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "18.1 ב'",
+     "place": "פוטאלפו",
+     "plan": "ראפטינג Bridge to Bridge (או קיאק רגוע)",
+     "km": 0,
+     "sleep": [
+      "camp",
+      "wild",
+      "cabana"
+     ]
+    },
+    {
+     "date": "19.1 ג'",
+     "place": "→ טרבלין / פארק לוס אלרסס",
+     "plan": "חוצים לארגנטינה במעבר פוטאלפו, אגמים ועצים בני 2,600 שנה",
+     "km": 120,
+     "sleep": [
+      "camp",
+      "hostel"
+     ]
+    },
+    {
+     "date": "20.1 ד'",
+     "place": "→ אל בולסון",
+     "plan": "עיר היפית, שוק אומנים, בירה מקומית",
+     "km": 170,
+     "sleep": [
+      "camp",
+      "hostel"
+     ]
+    },
+    {
+     "date": "21.1 ה'",
+     "place": "→ ברילוצ'ה",
+     "plan": "סירקויטו צ'יקו, בירה בסרו קטדרל",
+     "km": 120,
+     "sleep": [
+      "camp",
+      "hostel"
+     ]
+    },
+    {
+     "date": "22.1 ו'",
+     "place": "→ דרך 7 האגמים → סן מרטין דה לוס אנדס",
+     "plan": "אחד הכבישים היפים בארגנטינה, מגיעים לפני שבת",
+     "km": 190,
+     "sleep": [
+      "camp",
+      "hostel"
+     ]
+    },
+    {
+     "date": "23.1 ש'",
+     "place": "סן מרטין דה לוס אנדס",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "camp",
+      "hostel"
+     ]
+    },
+    {
+     "date": "24.1 א'",
+     "place": "→ פוקון",
+     "plan": "מעבר מאמויל מלאל מתחת להר לנין, מחזירים רכב (פוקון/טמוקו)",
+     "km": 170,
+     "sleep": [
+      "camp",
+      "hostel"
+     ]
+    }
+   ],
+   "treks": {
+    "1d": [
+     "t_tres",
+     "t_colgante",
+     "t_exploradores_mirador"
+    ],
+    "2-3d": [
+     "t_chalten_loop",
+     "t_patagonia_park"
+    ],
+    "4d": [
+     "t_castillo_circuit",
+     "t_jeinimeni_chacabuco"
+    ]
+   },
+   "extreme": [
+    "x_marble",
+    "x_baker",
+    "x_futa",
+    "x_futa_kayak",
+    "x_puyuhuapi_hot"
+   ],
+   "lodging_mix": "קמפינג מסודר רוב הלילות (קוינצ'ו לבישול), 3-4 פראי, קבינה בכל שבת",
+   "costs": [
+    {
+     "ref": "bus_ush_fte",
+     "kind": "pp"
+    },
+    {
+     "ref": "bus_fte_chalten",
+     "kind": "pp"
+    },
+    {
+     "ref": "hostel_fte_chalten",
+     "kind": "night",
+     "n": 10
+    },
+    {
+     "ref": "camp",
+     "kind": "night",
+     "n": 3
+    },
+    {
+     "ref": "x_moreno",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_chalten_loop",
+     "kind": "pp"
+    },
+    {
+     "ref": "gear_rent_chalten",
+     "kind": "gear_days",
+     "n": 3
+    },
+    {
+     "ref": "bus_chalten_antiguos",
+     "kind": "pp"
+    },
+    {
+     "ref": "hostel",
+     "kind": "night",
+     "n": 2
+    },
+    {
+     "ref": "ferry_chilechico_pax",
+     "kind": "pp"
+    },
+    {
+     "ref": "shuttle_ibanez_coy",
+     "kind": "pp"
+    },
+    {
+     "ref": "suv_mitta_coy",
+     "kind": "car_days",
+     "n": 20
+    },
+    {
+     "ref": "oneway_chile",
+     "kind": "group"
+    },
+    {
+     "ref": "ar_permit_cl_car",
+     "kind": "group"
+    },
+    {
+     "ref": "extra_driver_cl",
+     "kind": "group_days",
+     "n": 20,
+     "mult": 2
+    },
+    {
+     "ref": "fuel",
+     "kind": "fuel",
+     "car": "suv_mitta_coy",
+     "km_cl": 1900,
+     "km_ar": 800
+    },
+    {
+     "ref": "camp",
+     "kind": "night",
+     "n": 11
+    },
+    {
+     "ref": "wild",
+     "kind": "night",
+     "n": 3
+    },
+    {
+     "ref": "cabana",
+     "kind": "night",
+     "n": 6
+    },
+    {
+     "ref": "gear_buy",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_marble",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_baker",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_futa",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_puyuhuapi_hot",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_colgante",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_exploradores_mirador",
+     "kind": "pp"
+    }
+   ],
+   "pros": [
+    "רכב הכי זול שמצאתי",
+    "קבינה בכל יום מנוחה = מנוחה אמיתית",
+    "מסיים בפוקון בלי טיסה"
+   ],
+   "cons": [
+    "צפוף עם 2 מזוודות, צריך גגון",
+    "one way + אישור ארגנטינה ~650$ לקבוצה",
+    "בגיל 22 לבדוק תוספת נהג צעיר"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "יוצאים מקלפטה — פטגוניה שאף אחד לא מכיר",
+   "emoji": "🏜️",
+   "tagline": "פיקאפ מקלפטה, צ'אלטן ברכב, חוצים לצ'ילה בלוס אנטיגואוס, חוזרים בפאסו רובאיוס ורוטה 40 הנידחת",
+   "for_who": "הכי הרפתקה וחציות גבול, הכי יקר על רכב",
+   "car": {
+    "main": "pickup_calafate",
+    "alts": [
+     "car_calafate_mid"
+    ],
+    "pickup": "אל קלפטה (FTE): Hertz, Localiza, Ready, Summit, Always, Fox ועוד",
+    "dropoff": "אל קלפטה (רכב ארגנטינאי חייב לחזור לארגנטינה)",
+    "days": 29,
+    "why": "ענית שאולי לשכור בדרום ארגנטינה. בפועל זה לא זול יותר: 106-150$ ליום, ובגיל 22 Fox מגבילה לרכב קטן + 15$ ליום"
+   },
+   "route": "קלפטה → צ'אלטן → רוטה 40 → לוס אנטיגואוס → צ'ילה צ'יקו → אגם גנרל קררה → טרנקילו → סרו קסטיו → קויאייקה → פויוואפי/קואלט → קוקרן → טורטל → פאסו רובאיוס → קואבה דה לאס מאנוס → קלפטה → טיסה לברילוצ'ה → אוטובוס לפוקון",
+   "borders": [
+    "b_antiguos",
+    "b_roballos"
+   ],
+   "itinerary": [
+    {
+     "date": "20.12 א'",
+     "place": "אושוואיה → קלפטה",
+     "plan": "אוטובוס לילה/יום ~17.5 שעות דרך ריו גאייגוס (חוצים את צ'ילה פעמיים)",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "21-23.12",
+     "place": "אל קלפטה",
+     "plan": "פריטו מורנו יום אחד, קניות ציוד, ברים קטנים בעיר",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "24.12 ה'",
+     "place": "קלפטה → צ'אלטן ברכב",
+     "plan": "אוספים פיקאפ, 215 ק\"מ, עצירה בלה לאונה",
+     "km": 215,
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ]
+    },
+    {
+     "date": "25.12-2.1",
+     "place": "אל צ'אלטן",
+     "plan": "כמו בשאר ההצעות + לגו דל דסיירטו ברכב. סילבסטר 31.12, ימי מנוחה 26.12 ו-2.1",
+     "km": 150,
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ]
+    },
+    {
+     "date": "3.1 א'",
+     "place": "→ לוס אנטיגואוס",
+     "plan": "רוטה 40 צפונה, ~600 ק\"מ",
+     "km": 600,
+     "sleep": [
+      "camp",
+      "hostel"
+     ]
+    },
+    {
+     "date": "4.1 ב'",
+     "place": "→ צ'ילה צ'יקו → פוארטו גוואדל",
+     "plan": "חוצים ברכב, הכביש על האגם (אחד היפים בצ'ילה)",
+     "km": 120,
+     "sleep": [
+      "camp",
+      "wild"
+     ]
+    },
+    {
+     "date": "5-7.1",
+     "place": "ריו טרנקילו",
+     "plan": "מערות השיש, אקספלורדורס",
+     "km": 200,
+     "sleep": [
+      "camp",
+      "cabana"
+     ]
+    },
+    {
+     "date": "8.1 ו'",
+     "place": "→ סרו קסטיו",
+     "plan": "מגיעים לפני שבת",
+     "km": 125,
+     "sleep": [
+      "cabana"
+     ]
+    },
+    {
+     "date": "9.1 ש'",
+     "place": "סרו קסטיו",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "cabana"
+     ]
+    },
+    {
+     "date": "10-11.1",
+     "place": "סרו קסטיו → קויאייקה",
+     "plan": "לגונה סרו קסטיו ביום, ערב ברים בקויאייקה",
+     "km": 100,
+     "sleep": [
+      "hostel"
+     ]
+    },
+    {
+     "date": "12-13.1",
+     "place": "פויוואפי + קואלט",
+     "plan": "קרחון תלוי, מעיינות חמים",
+     "km": 230,
+     "sleep": [
+      "camp"
+     ]
+    },
+    {
+     "date": "14.1 ה'",
+     "place": "→ חזרה דרומה עד ריו טרנקילו",
+     "plan": "יום נסיעה ארוך",
+     "km": 350,
+     "sleep": [
+      "camp"
+     ]
+    },
+    {
+     "date": "15.1 ו'",
+     "place": "→ פוארטו ברטרנד",
+     "plan": "מגיעים לפני שבת ליד נהר בייקר",
+     "km": 70,
+     "sleep": [
+      "cabana"
+     ]
+    },
+    {
+     "date": "16.1 ש'",
+     "place": "פוארטו ברטרנד",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "cabana"
+     ]
+    },
+    {
+     "date": "17.1 א'",
+     "place": "ראפטינג בייקר → קוקרן",
+     "plan": "",
+     "km": 50,
+     "sleep": [
+      "camp"
+     ]
+    },
+    {
+     "date": "18.1 ב'",
+     "place": "קלטה טורטל (הלוך-חזור)",
+     "plan": "",
+     "km": 250,
+     "sleep": [
+      "camp"
+     ]
+    },
+    {
+     "date": "19.1 ג'",
+     "place": "→ פאסו רובאיוס → באחו קרקולס",
+     "plan": "דרך פארק פטגוניה וחוצים לארגנטינה בחצץ מרוחק",
+     "km": 200,
+     "sleep": [
+      "wild",
+      "hostel"
+     ]
+    },
+    {
+     "date": "20.1 ד'",
+     "place": "קואבה דה לאס מאנוס → גוברנדור גרגורס",
+     "plan": "ציורי ידיים בני 9,000 שנה בקניון",
+     "km": 350,
+     "sleep": [
+      "camp",
+      "hostel"
+     ]
+    },
+    {
+     "date": "21.1 ה'",
+     "place": "→ אל קלפטה",
+     "plan": "מחזירים רכב",
+     "km": 350,
+     "sleep": [
+      "hostel_fte_chalten"
+     ]
+    },
+    {
+     "date": "22.1 ו'",
+     "place": "טיסה קלפטה → ברילוצ'ה",
+     "plan": "",
+     "km": 0,
+     "sleep": [
+      "hostel"
+     ]
+    },
+    {
+     "date": "23.1 ש'",
+     "place": "ברילוצ'ה",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "hostel"
+     ]
+    },
+    {
+     "date": "24.1 א'",
+     "place": "→ פוקון באוטובוס",
+     "plan": "",
+     "km": 0,
+     "sleep": [
+      "hostel"
+     ]
+    }
+   ],
+   "treks": {
+    "1d": [
+     "t_tres",
+     "t_castillo_day",
+     "t_colgante"
+    ],
+    "2-3d": [
+     "t_chalten_loop",
+     "t_patagonia_park"
+    ],
+    "4d": [
+     "t_jeinimeni_chacabuco",
+     "t_castillo_circuit"
+    ]
+   },
+   "extreme": [
+    "x_marble",
+    "x_baker",
+    "x_exploradores_ice",
+    "x_horse"
+   ],
+   "lodging_mix": "חצי קמפינג, חצי הוסטל/קבינה",
+   "costs": [
+    {
+     "ref": "bus_ush_fte",
+     "kind": "pp"
+    },
+    {
+     "ref": "hostel_fte_chalten",
+     "kind": "night",
+     "n": 10
+    },
+    {
+     "ref": "camp",
+     "kind": "night",
+     "n": 3
+    },
+    {
+     "ref": "x_moreno",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_chalten_loop",
+     "kind": "pp"
+    },
+    {
+     "ref": "gear_rent_chalten",
+     "kind": "gear_days",
+     "n": 3
+    },
+    {
+     "ref": "pickup_calafate",
+     "kind": "car_days",
+     "n": 29
+    },
+    {
+     "ref": "young_driver_ar",
+     "kind": "group_days",
+     "n": 29,
+     "mult": 1
+    },
+    {
+     "ref": "cl_permit_ar_car",
+     "kind": "group"
+    },
+    {
+     "ref": "fuel",
+     "kind": "fuel",
+     "car": "pickup_calafate",
+     "km_cl": 1700,
+     "km_ar": 2000
+    },
+    {
+     "ref": "camp",
+     "kind": "night",
+     "n": 9
+    },
+    {
+     "ref": "cabana",
+     "kind": "night",
+     "n": 5
+    },
+    {
+     "ref": "hostel",
+     "kind": "night",
+     "n": 6
+    },
+    {
+     "ref": "gear_buy",
+     "kind": "pp"
+    },
+    {
+     "ref": "flight_fte_brc",
+     "kind": "pp"
+    },
+    {
+     "ref": "bus_brc_pucon",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_marble",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_baker",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_colgante",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_castillo_day",
+     "kind": "pp"
+    }
+   ],
+   "pros": [
+    "הכי פחות תיירותי",
+    "רכב כבר בצ'אלטן (לגו דל דסיירטו)",
+    "רוטה 40 + רובאיוס = הרפתקה"
+   ],
+   "cons": [
+    "הרכב הכי יקר וחייב לחזור לקלפטה",
+    "הרבה ק\"מ ונסיעה אחורה",
+    "בלי פוטאלפו ובלי 7 האגמים"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "טרנטה וקבינות — רגוע ונוח",
+   "emoji": "🏡",
+   "tagline": "רכב קטן הלוך-חזור מקויאייקה, בסיסים של 2-3 לילות בקבינות, ואז טסים לפוארטו מונט",
+   "for_who": "הכי נוח ולא מתיש. מוותר על השבוע בארגנטינה",
+   "car": {
+    "main": "sedan_mitta_coy",
+    "alts": [
+     "suv_mitta_coy"
+    ],
+    "pickup": "קויאייקה או שדה בלמסדה",
+    "dropoff": "אותו מקום (בלי קנס)",
+    "days": 13,
+    "why": "הכי זול, אבל Europcar צ'ילה מתירה רק SUV בקרטרה. אם מיטה לא מאשרת בכתב חצץ, לוקחים Creta (+3$ ליום)"
+   },
+   "route": "בסיסים: סרו קסטיו → ריו טרנקילו → פוארטו ברטרנד/קוקרן → פויוואפי → קויאייקה. טיסה BBA→PMC, שבוע: פוארטו ורס, צ'ילואה, פוקון",
+   "borders": [
+    "b_antiguos"
+   ],
+   "itinerary": [
+    {
+     "date": "20.12 א'",
+     "place": "אושוואיה → קלפטה",
+     "plan": "אוטובוס לילה/יום ~17.5 שעות דרך ריו גאייגוס (חוצים את צ'ילה פעמיים)",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "21-23.12",
+     "place": "אל קלפטה",
+     "plan": "פריטו מורנו יום אחד, קניות ציוד, ברים קטנים בעיר",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "24.12 ה'",
+     "place": "קלפטה → אל צ'אלטן",
+     "plan": "אוטובוס 3 שעות",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "25.12 ו'",
+     "place": "אל צ'אלטן",
+     "plan": "לגונה טורה (רגוע), מגיעים לפני שבת",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "26.12 ש'",
+     "place": "אל צ'אלטן",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0,
+     "rest": true
+    },
+    {
+     "date": "27-30.12",
+     "place": "אל צ'אלטן",
+     "plan": "טרק 2-3 ימים (לופ טורה-פואינסנו-לוס טרס) או ימי יום + רכיבת סוסים",
+     "sleep": [
+      "camp",
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "31.12 ה'",
+     "place": "אל צ'אלטן",
+     "plan": "סילבסטר! ברים ומסיבות בכפר, מטיילים מכל העולם",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "1.1 ו'",
+     "place": "אל צ'אלטן",
+     "plan": "התאוששות, קניות אוכל לשבת",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "2.1 ש'",
+     "place": "אל צ'אלטן",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0,
+     "rest": true
+    },
+    {
+     "date": "3.1 א'",
+     "place": "צ'אלטן → לוס אנטיגואוס",
+     "plan": "אוטובוס על רוטה 40 (~11 שעות). ישנים בכפר הדובדבנים",
+     "sleep": [
+      "hostel",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "4.1 ב'",
+     "place": "צ'ילה צ'יקו → פוארטו איבניז → קויאייקה",
+     "plan": "חוצים ברגל/מונית לצ'ילה, מעבורת נוסעים זולה על אגם גנרל קררה, שאטל לקויאייקה",
+     "sleep": [
+      "hostel",
+      "cabana"
+     ],
+     "km": 0
+    },
+    {
+     "date": "5-6.1",
+     "place": "סרו קסטיו (בסיס)",
+     "plan": "אוספים רכב, לגונה סרו קסטיו ביום",
+     "km": 95,
+     "sleep": [
+      "cabana"
+     ]
+    },
+    {
+     "date": "7-9.1",
+     "place": "ריו טרנקילו (בסיס)",
+     "plan": "מערות השיש, אקספלורדורס. 9.1 יום מנוחה, בלי נסיעה",
+     "km": 280,
+     "rest": true,
+     "sleep": [
+      "cabana",
+      "hostel"
+     ]
+    },
+    {
+     "date": "10-11.1",
+     "place": "פוארטו ברטרנד / קוקרן",
+     "plan": "ראפטינג בייקר, תצפית מפגש הנהרות",
+     "km": 120,
+     "sleep": [
+      "cabana"
+     ]
+    },
+    {
+     "date": "12.1",
+     "place": "→ קויאייקה",
+     "plan": "נסיעה ארוכה, ערב ברים",
+     "km": 330,
+     "sleep": [
+      "hostel"
+     ]
+    },
+    {
+     "date": "13-16.1",
+     "place": "פויוואפי (בסיס)",
+     "plan": "קרחון תלוי, יער מכושף, מעיינות חמים. 16.1 יום מנוחה, בלי נסיעה",
+     "km": 300,
+     "rest": true,
+     "sleep": [
+      "cabana"
+     ]
+    },
+    {
+     "date": "17.1 א'",
+     "place": "→ בלמסדה, מחזירים רכב, טיסה לפוארטו מונט",
+     "plan": "",
+     "km": 280,
+     "sleep": [
+      "hostel"
+     ]
+    },
+    {
+     "date": "18-22.1",
+     "place": "פוארטו ורס + צ'ילואה",
+     "plan": "הר געש אוסורנו, קפלים בצ'ילואה, באוטובוסים",
+     "km": 0,
+     "sleep": [
+      "hostel"
+     ]
+    },
+    {
+     "date": "23.1 ש'",
+     "place": "פוארטו ורס",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "hostel"
+     ]
+    },
+    {
+     "date": "24.1 א'",
+     "place": "→ פוקון באוטובוס",
+     "plan": "",
+     "km": 0,
+     "sleep": [
+      "hostel"
+     ]
+    }
+   ],
+   "treks": {
+    "1d": [
+     "t_torre",
+     "t_colgante",
+     "t_exploradores_mirador"
+    ],
+    "2-3d": [
+     "t_chalten_loop"
+    ],
+    "4d": [
+     "t_castillo_circuit"
+    ]
+   },
+   "extreme": [
+    "x_marble",
+    "x_baker",
+    "x_puyuhuapi_hot",
+    "x_horse"
+   ],
+   "lodging_mix": "קבינות ל-4 עם מטבח כמעט כל הלילות, הוסטל בעיר",
+   "costs": [
+    {
+     "ref": "bus_ush_fte",
+     "kind": "pp"
+    },
+    {
+     "ref": "bus_fte_chalten",
+     "kind": "pp"
+    },
+    {
+     "ref": "hostel_fte_chalten",
+     "kind": "night",
+     "n": 10
+    },
+    {
+     "ref": "camp",
+     "kind": "night",
+     "n": 3
+    },
+    {
+     "ref": "x_moreno",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_chalten_loop",
+     "kind": "pp"
+    },
+    {
+     "ref": "gear_rent_chalten",
+     "kind": "gear_days",
+     "n": 3
+    },
+    {
+     "ref": "bus_chalten_antiguos",
+     "kind": "pp"
+    },
+    {
+     "ref": "hostel",
+     "kind": "night",
+     "n": 2
+    },
+    {
+     "ref": "ferry_chilechico_pax",
+     "kind": "pp"
+    },
+    {
+     "ref": "shuttle_ibanez_coy",
+     "kind": "pp"
+    },
+    {
+     "ref": "sedan_mitta_coy",
+     "kind": "car_days",
+     "n": 13
+    },
+    {
+     "ref": "extra_driver_cl",
+     "kind": "group_days",
+     "n": 13,
+     "mult": 2
+    },
+    {
+     "ref": "fuel",
+     "kind": "fuel",
+     "car": "sedan_mitta_coy",
+     "km_cl": 1450,
+     "km_ar": 0
+    },
+    {
+     "ref": "cabana",
+     "kind": "night",
+     "n": 11
+    },
+    {
+     "ref": "hostel",
+     "kind": "night",
+     "n": 8
+    },
+    {
+     "ref": "flight_bba_pmc",
+     "kind": "pp"
+    },
+    {
+     "ref": "bus_pmc_pucon",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_marble",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_baker",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_puyuhuapi_hot",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_colgante",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_exploradores_mirador",
+     "kind": "pp"
+    },
+    {
+     "ref": "local_buses_lakes",
+     "kind": "fixed_pp",
+     "usd": 40,
+     "label": "אוטובוסים פוארטו ורס/צ'ילואה (הערכה)"
+    }
+   ],
+   "pros": [
+    "בלי ציוד קמפינג",
+    "פחות שעות נהיגה",
+    "רכב הכי זול ובלי one way"
+   ],
+   "cons": [
+    "טרנטה בחצץ = סיכון לפנצ'ר ולביטוח",
+    "בלי טורטל ובלי פוטאלפו",
+    "השבוע הנוסף בצ'ילה ולא בפטגוניה הנידחת"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "בלי רכב — אוטובוסים, טרמפים ואוהל",
+   "emoji": "🎒",
+   "tagline": "הכי זול: אוטובוסים מקומיים וטרמפים (נפוץ מאוד בקרטרה), אוהלים וקמפינג",
+   "for_who": "הכי זול והכי 'תרמילאי', הכי פחות שליטה בזמנים",
+   "car": {
+    "main": null,
+    "alts": [
+     "suv_mitta_coy"
+    ],
+    "pickup": "-",
+    "dropoff": "-",
+    "days": 0,
+    "why": "אפשר לשכור רכב ל-2-3 ימים רק לקטע טרנקילו-אקספלורדורס-טורטל"
+   },
+   "route": "צ'ילה צ'יקו → קויאייקה → סרו קסטיו → טרנקילו → קוקרן → קויאייקה → פויוואפי → פוטאלפו → אסקל → בולסון → ברילוצ'ה → פוקון, הכל באוטובוסים",
+   "borders": [
+    "b_antiguos",
+    "b_futa",
+    "b_mamuil"
+   ],
+   "itinerary": [
+    {
+     "date": "20.12 א'",
+     "place": "אושוואיה → קלפטה",
+     "plan": "אוטובוס לילה/יום ~17.5 שעות דרך ריו גאייגוס (חוצים את צ'ילה פעמיים)",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "21-23.12",
+     "place": "אל קלפטה",
+     "plan": "פריטו מורנו יום אחד, קניות ציוד, ברים קטנים בעיר",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "24.12 ה'",
+     "place": "קלפטה → אל צ'אלטן",
+     "plan": "אוטובוס 3 שעות",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "25.12 ו'",
+     "place": "אל צ'אלטן",
+     "plan": "לגונה טורה (רגוע), מגיעים לפני שבת",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "26.12 ש'",
+     "place": "אל צ'אלטן",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "sleep": [
+      "hostel_fte_chalten",
+      "camp"
+     ],
+     "km": 0,
+     "rest": true
+    },
+    {
+     "date": "27-30.12",
+     "place": "אל צ'אלטן",
+     "plan": "טרק 2-3 ימים (לופ טורה-פואינסנו-לוס טרס) או ימי יום + רכיבת סוסים",
+     "sleep": [
+      "camp",
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "31.12 ה'",
+     "place": "אל צ'אלטן",
+     "plan": "סילבסטר! ברים ומסיבות בכפר, מטיילים מכל העולם",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "1.1 ו'",
+     "place": "אל צ'אלטן",
+     "plan": "התאוששות, קניות אוכל לשבת",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0
+    },
+    {
+     "date": "2.1 ש'",
+     "place": "אל צ'אלטן",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "sleep": [
+      "hostel_fte_chalten"
+     ],
+     "km": 0,
+     "rest": true
+    },
+    {
+     "date": "3.1 א'",
+     "place": "צ'אלטן → לוס אנטיגואוס",
+     "plan": "אוטובוס על רוטה 40 (~11 שעות). ישנים בכפר הדובדבנים",
+     "sleep": [
+      "hostel",
+      "camp"
+     ],
+     "km": 0
+    },
+    {
+     "date": "4.1 ב'",
+     "place": "צ'ילה צ'יקו → פוארטו איבניז → קויאייקה",
+     "plan": "חוצים ברגל/מונית לצ'ילה, מעבורת נוסעים זולה על אגם גנרל קררה, שאטל לקויאייקה",
+     "sleep": [
+      "hostel",
+      "cabana"
+     ],
+     "km": 0
+    },
+    {
+     "date": "5-8.1",
+     "place": "סרו קסטיו → ריו טרנקילו",
+     "plan": "אוטובוס/טרמפ, לגונה ביום, מערות השיש",
+     "km": 0,
+     "sleep": [
+      "camp",
+      "wild"
+     ]
+    },
+    {
+     "date": "9.1 ש'",
+     "place": "ריו טרנקילו",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "camp"
+     ]
+    },
+    {
+     "date": "10-13.1",
+     "place": "פוארטו ברטרנד → קוקרן → פארק פטגוניה",
+     "plan": "ראפטינג בייקר, קמפינג בפארק",
+     "km": 0,
+     "sleep": [
+      "camp"
+     ]
+    },
+    {
+     "date": "14-15.1",
+     "place": "→ קויאייקה → פויוואפי",
+     "plan": "אוטובוסים צפונה",
+     "km": 0,
+     "sleep": [
+      "hostel",
+      "camp"
+     ]
+    },
+    {
+     "date": "16.1 ש'",
+     "place": "פויוואפי",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "camp"
+     ]
+    },
+    {
+     "date": "17-19.1",
+     "place": "קואלט → פוטאלפו",
+     "plan": "ראפטינג",
+     "km": 0,
+     "sleep": [
+      "camp"
+     ]
+    },
+    {
+     "date": "20-22.1",
+     "place": "→ אסקל → אל בולסון → ברילוצ'ה",
+     "plan": "אוטובוסים ארגנטינאים נוחים",
+     "km": 0,
+     "sleep": [
+      "hostel"
+     ]
+    },
+    {
+     "date": "23.1 ש'",
+     "place": "ברילוצ'ה",
+     "plan": "יום מנוחה, בלי נסיעה",
+     "km": 0,
+     "rest": true,
+     "sleep": [
+      "hostel"
+     ]
+    },
+    {
+     "date": "24.1 א'",
+     "place": "→ פוקון",
+     "plan": "",
+     "km": 0,
+     "sleep": [
+      "hostel"
+     ]
+    }
+   ],
+   "treks": {
+    "1d": [
+     "t_torre",
+     "t_castillo_day",
+     "t_colgante"
+    ],
+    "2-3d": [
+     "t_chalten_loop",
+     "t_patagonia_park"
+    ],
+    "4d": [
+     "t_castillo_circuit"
+    ]
+   },
+   "extreme": [
+    "x_marble",
+    "x_baker",
+    "x_futa"
+   ],
+   "lodging_mix": "קמפינג כמעט כל הלילות, הוסטל בערים",
+   "costs": [
+    {
+     "ref": "bus_ush_fte",
+     "kind": "pp"
+    },
+    {
+     "ref": "bus_fte_chalten",
+     "kind": "pp"
+    },
+    {
+     "ref": "hostel_fte_chalten",
+     "kind": "night",
+     "n": 10
+    },
+    {
+     "ref": "camp",
+     "kind": "night",
+     "n": 3
+    },
+    {
+     "ref": "x_moreno",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_chalten_loop",
+     "kind": "pp"
+    },
+    {
+     "ref": "gear_rent_chalten",
+     "kind": "gear_days",
+     "n": 3
+    },
+    {
+     "ref": "bus_chalten_antiguos",
+     "kind": "pp"
+    },
+    {
+     "ref": "hostel",
+     "kind": "night",
+     "n": 2
+    },
+    {
+     "ref": "ferry_chilechico_pax",
+     "kind": "pp"
+    },
+    {
+     "ref": "shuttle_ibanez_coy",
+     "kind": "pp"
+    },
+    {
+     "ref": "bus_local_aysen",
+     "kind": "pp"
+    },
+    {
+     "ref": "ar_buses",
+     "kind": "fixed_pp",
+     "usd": 90,
+     "label": "אוטובוסים פוטאלפו→אסקל→בולסון→ברילוצ'ה (הערכה)"
+    },
+    {
+     "ref": "bus_brc_pucon",
+     "kind": "pp"
+    },
+    {
+     "ref": "camp",
+     "kind": "night",
+     "n": 13
+    },
+    {
+     "ref": "wild",
+     "kind": "night",
+     "n": 2
+    },
+    {
+     "ref": "hostel",
+     "kind": "night",
+     "n": 5
+    },
+    {
+     "ref": "gear_buy",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_marble",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_baker",
+     "kind": "pp"
+    },
+    {
+     "ref": "x_futa",
+     "kind": "pp"
+    },
+    {
+     "ref": "t_colgante",
+     "kind": "pp"
+    }
+   ],
+   "pros": [
+    "הכי זול בפער",
+    "פוגשים מלא מטיילים בטרמפים",
+    "בלי פיקדון ובלי ביטוח רכב"
+   ],
+   "cons": [
+    "אוטובוסים 2-3 פעמים בשבוע בחלק מהקטעים",
+    "4 אנשים + מזוודות = טרמפים קשים, כנראה להתפצל לזוגות",
+    "מפספסים מקומות בלי תחבורה (אקספלורדורס, טורטל)"
+   ]
+  }
+ ]
+}
