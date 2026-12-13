@@ -175,7 +175,7 @@ def cmd_html():
  <details><summary>💸 עלויות לבן אדם</summary><table class='cost'>{cost}<tr class='tot'><td>סה"כ</td><td>${t:,.0f}</td></tr></table></details>
 </section>""")
     page = f"""<!DOCTYPE html><html lang='he' dir='rtl'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
-<title>סוכן הקרטרה — 5 הצעות</title><style>
+<title>סוכן הקרטרה — 5 הצעות</title><meta name='claude:search' content='Five road-trip plans for the Carretera Austral and Patagonia for a group of four, comparing car, camper and bus options. Each plan has a day-by-day route, lodging, treks, extreme activities, border crossings and a per-person cost. Dark mobile page with expandable sections.'><style>
 :root{{--bg:#0f1716;--card:#17221f;--ink:#e9f1ec;--mut:#9db3a9;--acc:#4fd1a5;--warn:#f2b76b}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,'Segoe UI',Arial,sans-serif}}
 main{{max-width:760px;margin:auto;padding:20px 14px 60px}}h1{{font-size:1.7rem;margin:.2em 0}}
