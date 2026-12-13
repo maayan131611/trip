@@ -714,5 +714,99 @@
    "cars": "רשת צ'יליאנית, פיקאפים",
    "notes": "לא בדקתי מחירים"
   }
+ ],
+ "campers_detail": [
+  {
+   "company": "Yeti Campers",
+   "model": "Nomad 4x4 (Hilux)",
+   "sleeps": "3 (+1 באוהל)",
+   "pickup": "Coyhaique / Puerto Varas / Punta Arenas",
+   "price": "Dec-Feb CLP 270k/יום (10-14 ימים), 240k (15+)",
+   "oneway": "Coyhaique↔Puerto Varas CLP 500k, Coyhaique↔Punta Arenas 500k, PA↔PV 750k",
+   "argentina": "CLP 200k + 25k ליום בארגנטינה",
+   "extras": "ביטוח שמשה+צמיגים CLP 290k (מומלץ לקרטרה)",
+   "age": "לא כתוב",
+   "source": "https://yeticampers.com/nomad-camper/",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "Wicked South America",
+   "model": "Big Nomade 4x4 / Expedition 4x4 (Hilux)",
+   "sleeps": "4",
+   "pickup": "Punta Arenas / Puerto Varas / Santiago / Calama (Natales לפי בקשה)",
+   "price": "מ-108€ ליום, ינואר רק בהצעה",
+   "oneway": "בהצעה נפרדת; בלוג: ~500$ סנטיאגו→פונטה ארנס",
+   "argentina": "בלוג: ~100$ אישור + ביטוח",
+   "extras": "",
+   "age": "21+, רישיון 3 שנים לפחות",
+   "source": "https://wickedsouthamerica.com/campers/big-nomade/",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "Andes Campers",
+   "model": "Nomad / Partner (אוטומט) / Premium",
+   "sleeps": "4 / 4 / 5",
+   "pickup": "מסירה ב-Coyhaique, Punta Arenas, Puerto Montt ועוד",
+   "price": "רק בהצעה",
+   "oneway": "יש, מחיר בהצעה",
+   "argentina": "באישור מראש, מטפלים בניירת",
+   "extras": "",
+   "age": "21+ בטופס",
+   "source": "https://www.cooldrive-nomad.com/en/camper-rental/chile/andes-campers-cl",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "The Shepherd Company",
+   "model": "פיקאפ 4x4 + 2 אוהלי גג",
+   "sleeps": "4",
+   "pickup": "Coyhaique / Balmaceda",
+   "price": "עד CLP 149k+IVA ליום בעונה",
+   "oneway": "לא כתוב",
+   "argentina": "מותר בהודעה מראש",
+   "extras": "",
+   "age": "לא כתוב",
+   "source": "https://carretera-austral.cl/producto/arriendo-de-camionetas-camper/",
+   "checked": "2026-12-13",
+   "notes": "המודעה מסומנת לא זמינה"
+  },
+  {
+   "company": "Uozi Campers",
+   "model": "Puma / Puma Plus / Condor",
+   "sleeps": "2-3",
+   "pickup": "Coyhaique / Puerto Varas / Punta Arenas / Santiago",
+   "price": "לא פורסם",
+   "oneway": "יש מבצעי relocation",
+   "argentina": "אפשרי",
+   "extras": "",
+   "age": "לא כתוב",
+   "source": "https://uozicampers.com/",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "Holiday Rent",
+   "model": "Patagonia Double Cab ועוד",
+   "sleeps": "2-3",
+   "pickup": "Punta Arenas / Santiago, one-way ל-Balmaceda ו-Puerto Montt",
+   "price": "117-259€ ליום כולל ביטוח",
+   "oneway": "לפי מרחק",
+   "argentina": "ניירת וביטוח בהזמנה",
+   "extras": "השתתפות עצמית 2,100€",
+   "age": "לא כתוב",
+   "source": "https://www.holidayrent.cl/english/",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "קמפרים בקלפטה (Motor Home Time, Ruta Sur, Like)",
+   "model": "קמפרוואן / מוטורהום עד 6",
+   "sleeps": "2-6",
+   "pickup": "El Calafate",
+   "price": "ינואר מ-225$ ליום, חציון 422$",
+   "oneway": "אושוואיה כן; פוארטו מונט לא מוזכר",
+   "argentina": "באישור החברה",
+   "extras": "",
+   "age": "לפי חברה",
+   "source": "https://www.cooldrive-nomad.com/en/camper-rental/argentina/el-calafate",
+   "checked": "2026-12-12"
+  }
  ]
 }
