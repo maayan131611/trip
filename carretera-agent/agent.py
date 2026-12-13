@@ -6,6 +6,8 @@ python3 agent.py cost       # טבלת עלות לבן אדם לכל 5 ההצע�
 python3 agent.py show 2     # פירוט מלא של הצעה
 python3 agent.py check      # מה עוד לא מאומת ושווה לבדוק לפני הזמנה
 python3 agent.py html       # בונה proposals.html (דף לטלפון)
+python3 agent.py cars       # כל הרכבים בנפרד, עלות לבן אדם
+python3 agent.py routes     # כל המסלולים בנפרד
 """
 import json, sys, html
 from pathlib import Path
@@ -110,6 +112,31 @@ def cmd_show(pid):
     print(f"  {'-' * 7}\n  {t:>7,.0f}$  סה\"כ  (~{usd_ils(t):,.0f} ₪)")
 
 
+CAR_ORDER = ["suv_mitta_coy", "pickup_keddy_coy", "suv_big_coy", "van_coy", "camper_yeti_nomad", "sedan_mitta_coy", "car_calafate_mid", "pickup_calafate", "camper_jb_4x4", "camper_andes"]
+
+
+def car_rows(days=20):
+    out = []
+    for cid in CAR_ORDER:
+        c = INDEX[cid]
+        pp = c["usd_day_jan_est"] * days / GROUP
+        out.append((c, pp))
+    return out
+
+
+def cmd_cars():
+    print("רכב | חברה | איסוף | $ ליום (ינואר) | $ לבן אדם ל-20 יום")
+    for c, pp in car_rows():
+        print(f"{c['name']} | {c['company']} | {c['pickup']} | {c['usd_day_jan_est']} | {pp:,.0f}\n   {c['notes']}")
+
+
+def cmd_routes():
+    for r in load("routes.json")["routes"]:
+        print(f"{r['id']}. {r['name']}{' ★' if r.get('recommended') else ''} — {r['days']} ימים, ~{r['km']:,} ק\"מ, החזרה: {r['car_return']}")
+        print("   " + " → ".join(r["stops"]))
+        print(f"   👍 {r['pros']}  👎 {r['cons']}")
+
+
 def cmd_check():
     print("לבדוק לפני הזמנה (לא מאומת או הערכה):")
     for sec in ("cars", "car_fees", "transport", "lodging", "treks", "extreme"):
@@ -137,6 +164,14 @@ def esc(s):
 def cmd_html():
     cards = []
     summary = []
+    car_tbl = "".join(
+        f"<tr><td><b>{esc(c['name'])}</b><br><small>{esc(c['company'])} · {esc(c['pickup'])}</small><br><small>{esc(c['notes'])}</small></td>"
+        f"<td>${c['usd_day_jan_est']}</td><td>${pp:,.0f}</td></tr>" for c, pp in car_rows())
+    route_cards = "".join(
+        f"<div class='rt'><h3>{r['id']}. {esc(r['name'])}{' <span class=badge>ההמלצה שלי</span>' if r.get('recommended') else ''}</h3>"
+        f"<p><b>{r['days']} ימים · ~{r['km']:,} ק\"מ</b> · החזרה: {esc(r['car_return'])} · אחרי: {esc(r['after'])}</p>"
+        f"<p class='stops'>{' → '.join(esc(x) for x in r['stops'])}</p><p>👍 {esc(r['pros'])}<br>👎 {esc(r['cons'])}</p></div>"
+        for r in load("routes.json")["routes"])
     for p in proposals():
         t, u, rows = proposal_cost(p)
         rec = p.get("recommended")
@@ -185,13 +220,17 @@ main{{max-width:760px;margin:auto;padding:20px 14px 60px}}h1{{font-size:1.7rem;m
 .tag{{color:var(--mut)}}.big{{font-size:1.5rem;font-weight:800;margin:.3em 0}}.big small{{font-size:.8rem;font-weight:400;color:var(--mut)}}
 details{{border-top:1px solid #26332f;padding:8px 0}}summary{{cursor:pointer;font-weight:700}}ul{{padding-inline-start:18px}}li{{margin:6px 0}}
 small{{color:var(--mut)}}tr.rest td{{background:#1f2b27}}.est{{color:var(--warn);font-size:.75rem}}.tot td{{font-weight:800}}
-.pc{{list-style:none;padding:0}}a{{color:var(--acc)}}.note{{background:#1f2b27;border-radius:10px;padding:10px 12px;color:var(--mut);font-size:.9rem}}
+.pc{{list-style:none;padding:0}}.rt{{border-top:1px solid #26332f;padding:6px 0}}.rt h3{{margin:.4em 0;font-size:1.1rem}}.stops{{color:var(--mut);font-size:.9rem}}a{{color:var(--acc)}}.note{{background:#1f2b27;border-radius:10px;padding:10px 12px;color:var(--mut);font-size:.9rem}}
 </style></head><body><main>
 <h1>🏔️ הקרטרה אוסטרל — 5 הצעות</h1>
 <p class='sub'>4 אנשים · 3 נהגים · אושוואיה 20.12 → קלפטה → סילבסטר בצ'אלטן → קרטרה 14 ימים → שבוע חזרה → פוקון ~24.1 · יום מנוחה כל שבת בלי נסיעה</p>
 <table class='sum'><tr><td><b>הצעה</b></td><td><b>לבן אדם</b></td><td></td></tr>{''.join(summary)}</table>
 <p class='note'>מחירים נבדקו 12-13.12.2026. מה שמסומן "הערכה" לא אומת ועוד יבדק לפני הזמנה. ₪ לפי {CAT['rates']['USD_ILS']['value']} לדולר. בלי ביטוח, ברים וקניות.
 רוצים להגיע לפוקון עד 20.1? מקצרים את הקרטרה ל-11 יום או את השבוע בארגנטינה ל-4 ימים.</p>
+<section class='card'><h2>🚗 רכב בנפרד</h2><p class='tag'>מחיר ליום בינואר (הערכה לפי מחירי דצמבר) ולבן אדם ל-20 יום. בלי דלק ועמלות: one-way ~500$ לקבוצה, אישור ארגנטינה 105-290$, נהג נוסף ~6$ ליום, נהג צעיר בארגנטינה 15$ ליום.</p>
+<table><tr><td><b>רכב</b></td><td><b>ליום</b></td><td><b>לבן אדם</b></td></tr>{car_tbl}</table></section>
+<section class='card'><h2>🗺️ מסלול בנפרד</h2><p class='tag'>כל מסלול עובד עם כל רכב. טרנטה רק במסלול ה'.</p>{route_cards}</section>
+<h2 style='margin-top:30px'>📦 5 חבילות מלאות (רכב + מסלול + הכל)</h2>
 {''.join(cards)}
 <p class='note'>נבנה מהקוד ב-carretera-agent/ (agent.py + data/*.json). משנים נתון בקובץ ומריצים <code>python3 agent.py html</code>.</p>
 </main></body></html>"""
@@ -201,4 +240,4 @@ small{{color:var(--mut)}}tr.rest td{{background:#1f2b27}}.est{{color:var(--warn)
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "cost"
-    {"cost": cmd_cost, "check": cmd_check, "ask": cmd_ask, "html": cmd_html}.get(cmd, lambda: cmd_show(sys.argv[2]))()
+    {"cost": cmd_cost, "cars": cmd_cars, "routes": cmd_routes, "check": cmd_check, "ask": cmd_ask, "html": cmd_html}.get(cmd, lambda: cmd_show(sys.argv[2]))()
