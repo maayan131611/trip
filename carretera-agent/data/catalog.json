@@ -808,5 +808,56 @@
    "source": "https://www.cooldrive-nomad.com/en/camper-rental/argentina/el-calafate",
    "checked": "2026-12-12"
   }
- ]
+ ],
+ "quotes": [
+  {
+   "what": "Hertz Puerto Montt airport, Corolla Cross, 4-24.1.2027, age 22, round trip",
+   "total_usd": 1560.33,
+   "per_day": 52,
+   "checked": "2026-12-13",
+   "source": "Hertz connector",
+   "notes": "pay later, ביטול חינם. כולל מיסים ועמלות 468$+219$+249$"
+  },
+  {
+   "what": "Hertz El Calafate airport 23.12-21.1, age 22",
+   "total_usd": null,
+   "checked": "2026-12-13",
+   "source": "Hertz connector",
+   "notes": "יש Amarok / Nissan Frontier 4x4 / Corolla Cross אבל בלי מחיר אונליין. 24.12 הסניף סגור. אין Hertz בבלמסדה/קויאייקה בכלי"
+  },
+  {
+   "what": "Tripadvisor El Chaltén 29.12-3.1, 4 adults",
+   "options": [
+    {
+     "name": "La Comarca",
+     "usd": 704,
+     "rating": 3.9
+    },
+    {
+     "name": "Los Viajeros",
+     "usd": 907,
+     "rating": 3.6
+    }
+   ],
+   "checked": "2026-12-13",
+   "notes": "רק 2 עם זמינות מתוך 10! להזמין מהר"
+  },
+  {
+   "what": "Tripadvisor Río Tranquilo 8-10.1, 4 adults",
+   "options": [
+    {
+     "name": "Cabañas Río Exploradores",
+     "usd": 591,
+     "rating": 3.6
+    }
+   ],
+   "checked": "2026-12-13"
+  }
+ ],
+ "climate": {
+  "Coyhaique_jan": "נורמה 8°-20°. ינואר 2026 בפועל: מ-2°- עד 33°",
+  "source": "AccuWeather",
+  "checked": "2026-12-13",
+  "gear_note": "שק שינה לנוחות ~0°"
+ }
 }
