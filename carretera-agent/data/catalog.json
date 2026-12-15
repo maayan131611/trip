@@ -1,0 +1,863 @@
+{
+ "updated": "2026-12-13",
+ "rates": {
+  "USD_CLP": {
+   "value": 1028,
+   "source": "memory 3.12.2026",
+   "verified": false
+  },
+  "USD_ILS": {
+   "value": 3.25,
+   "source": "https://funder.co.il/article/216679",
+   "verified": false
+  }
+ },
+ "cars": [
+  {
+   "id": "suv_mitta_coy",
+   "type": "SUV",
+   "name": "Hyundai Creta / Corolla Cross",
+   "company": "Mitta",
+   "pickup": "Coyhaique",
+   "usd_day": 34,
+   "usd_day_jan_est": 45,
+   "seats": 5,
+   "sleeps": 0,
+   "consumption_l100": 8.5,
+   "fuel": "gas",
+   "source": "https://www.discovercars.com/chile/coyhaique",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "מחיר ל-15-23.12, בינואר כנראה יותר. מטען קטן ל-2 מזוודות + 2 תרמילים + אוהלים, כדאי גגון"
+  },
+  {
+   "id": "suv_big_coy",
+   "type": "SUV",
+   "name": "Subaru Forester",
+   "company": "Europcar/Sixt",
+   "pickup": "Coyhaique",
+   "usd_day": 83,
+   "usd_day_jan_est": 95,
+   "seats": 5,
+   "sleeps": 0,
+   "consumption_l100": 9,
+   "fuel": "gas",
+   "source": "https://www.discovercars.com/chile/coyhaique",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "מטען גדול יותר, AWD"
+  },
+  {
+   "id": "pickup_keddy_coy",
+   "type": "4x4",
+   "name": "Mitsubishi Triton 4x4 (פיקאפ)",
+   "company": "Keddy / Europcar",
+   "pickup": "Coyhaique",
+   "usd_day": 65,
+   "usd_day_jan_est": 80,
+   "seats": 5,
+   "sleeps": 0,
+   "consumption_l100": 10,
+   "fuel": "diesel",
+   "source": "https://www.discovercars.com/chile/coyhaique",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "ארגז לכל הציוד. Europcar עד 99$"
+  },
+  {
+   "id": "sedan_mitta_coy",
+   "type": "sedan",
+   "name": "Hyundai i20 / Accent",
+   "company": "Mitta",
+   "pickup": "Coyhaique",
+   "usd_day": 31,
+   "usd_day_jan_est": 40,
+   "seats": 5,
+   "sleeps": 0,
+   "consumption_l100": 6.5,
+   "fuel": "gas",
+   "source": "https://www.discovercars.com/chile/coyhaique",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "זול, אבל Europcar צ'ילה מתירה בקרטרה רק SUV/פיקאפ. לוודא בכתב שמיטה מרשה חצץ. מרווח גחון נמוך בדרום"
+  },
+  {
+   "id": "van_coy",
+   "type": "van",
+   "name": "Peugeot Traveller (ואן 8 מקומות)",
+   "company": "DiscoverCars",
+   "pickup": "Coyhaique (delivery)",
+   "usd_day": 105,
+   "usd_day_jan_est": 120,
+   "seats": 8,
+   "sleeps": 0,
+   "consumption_l100": 9,
+   "fuel": "diesel",
+   "source": "https://www.discovercars.com/chile/coyhaique",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "מקום לכל הציוד, לא לישון"
+  },
+  {
+   "id": "camper_yeti_nomad",
+   "type": "camper",
+   "name": "Yeti Nomad 4x4 Camper (Hilux)",
+   "company": "Yeti Campers",
+   "pickup": "Coyhaique / Puerto Varas / Punta Arenas",
+   "usd_day": 136,
+   "usd_day_jan_est": 160,
+   "seats": 5,
+   "sleeps": 3,
+   "consumption_l100": 12,
+   "fuel": "diesel",
+   "source": "https://yeticampers.com/",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "החל מ-CLP 140,000 ליום. ישנים 3 ברכב + 1 באוהל. מחיר ינואר, החזרה במקום אחר ואישור ארגנטינה: לבקש הצעה"
+  },
+  {
+   "id": "camper_jb_4x4",
+   "type": "camper",
+   "name": "JB Campers 4x4 פיקאפ עם אוהל גג",
+   "company": "JB Campers",
+   "pickup": "Puerto Montt / Puerto Varas / Osorno",
+   "usd_day": 122,
+   "usd_day_jan_est": 122,
+   "seats": 2,
+   "sleeps": 2,
+   "consumption_l100": 11,
+   "fuel": "diesel",
+   "source": "https://www.jbcampers.cl/en",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "ישן 2 בלבד, ל-4 צריך שניים או אחד + ואן. מתאים רק אם מתחילים מצפון"
+  },
+  {
+   "id": "camper_jb_van",
+   "type": "camper",
+   "name": "JB Campers Van",
+   "company": "JB Campers",
+   "pickup": "Puerto Montt / Puerto Varas",
+   "usd_day": 82,
+   "usd_day_jan_est": 82,
+   "seats": 2,
+   "sleeps": 2,
+   "consumption_l100": 9,
+   "fuel": "gas",
+   "source": "https://www.jbcampers.cl/en",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "הכי זול מהקמפרים, 2 ישנים"
+  },
+  {
+   "id": "camper_andes",
+   "type": "camper",
+   "name": "Andes Campers 4x4 (Amarok/Hilux)",
+   "company": "Andes Campers",
+   "pickup": "Santiago / Punta Arenas",
+   "usd_day": null,
+   "usd_day_jan_est": 150,
+   "seats": 4,
+   "sleeps": 2,
+   "consumption_l100": 12,
+   "fuel": "diesel",
+   "source": "https://www.andescampers.com/eng/index.php",
+   "checked": "2026-12-12",
+   "verified": false,
+   "notes": "מחיר רק בהצעה. מטפלים בניירת לארגנטינה לפי ביקורת. יש one-way"
+  },
+  {
+   "id": "jimny_condor",
+   "type": "4x4",
+   "name": "Suzuki Jimny 5 דלתות + אוהל גג",
+   "company": "Condor Rentals",
+   "pickup": "Santiago",
+   "usd_day": 89,
+   "usd_day_jan_est": 89,
+   "seats": 4,
+   "sleeps": 2,
+   "consumption_l100": 8,
+   "fuel": "gas",
+   "source": "https://condorrentals.com/",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "איסוף רק בסנטיאגו, לא מעשי לכם. לידע"
+  },
+  {
+   "id": "car_calafate_mid",
+   "type": "SUV",
+   "name": "Midsize / SUV בקלפטה",
+   "company": "Hertz/Localiza/Ready/Summit ועוד",
+   "pickup": "El Calafate (FTE)",
+   "usd_day": 106,
+   "usd_day_jan_est": 120,
+   "seats": 5,
+   "sleeps": 0,
+   "consumption_l100": 8.5,
+   "fuel": "gas",
+   "source": "https://www.rentcars.com/en/airports/argentina/fte-comandante-armando-tola-el-calafate-santa-cruz-province",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "ממוצע 130$ ליום. קומפקט ~89$. רכב ארגנטינאי חייב לחזור לארגנטינה"
+  },
+  {
+   "id": "pickup_calafate",
+   "type": "4x4",
+   "name": "Toyota Hilux בקלפטה",
+   "company": "Always ועוד",
+   "pickup": "El Calafate (FTE)",
+   "usd_day": 142,
+   "usd_day_jan_est": 150,
+   "seats": 5,
+   "sleeps": 0,
+   "consumption_l100": 10,
+   "fuel": "diesel",
+   "source": "https://www.rentcars.com/en/airports/argentina/fte-comandante-armando-tola-el-calafate-santa-cruz-province",
+   "checked": "2026-12-12",
+   "verified": true,
+   "notes": "Fox: נהג 21-22 רק רכבים קטנים + 15$ ליום. לבדוק כל חברה"
+  }
+ ],
+ "car_fees": [
+  {
+   "id": "oneway_chile",
+   "name": "החזרה בעיר אחרת בצ'ילה (קויאייקה→פוארטו מונט/פוקון)",
+   "usd": 500,
+   "verified": false,
+   "source": "patagoniatourism via memory 11.12",
+   "notes": "משתנה לפי חברה, לבקש בכתב"
+  },
+  {
+   "id": "ar_permit_cl_car",
+   "name": "אישור יציאה לארגנטינה לרכב צ'יליאני",
+   "usd": 150,
+   "low": 105,
+   "high": 290,
+   "verified": true,
+   "source": "Europcar ~116$, Hertz CLP 250k+IVA (memory 11.12); 79k CLP (destinationlesstravel)",
+   "notes": "לבקש 7-10 ימים מראש, כולל ביטוח חובה לארגנטינה"
+  },
+  {
+   "id": "cl_permit_ar_car",
+   "name": "אישור יציאה לצ'ילה לרכב ארגנטינאי",
+   "usd": 150,
+   "verified": false,
+   "source": "Fox: לבקש 96 שעות עבודה מראש, מחיר לא פורסם",
+   "notes": ""
+  },
+  {
+   "id": "young_driver_ar",
+   "name": "תוספת נהג צעיר (21-22) בארגנטינה",
+   "usd_day": 15,
+   "verified": true,
+   "source": "https://foxrentacar.com/en/locations/argentina/el-calafate-airport/rental-policies.html",
+   "notes": "ב-Fox. בצ'ילה לא מצאתי מחיר, לבדוק"
+  },
+  {
+   "id": "extra_driver_cl",
+   "name": "נהג נוסף (Europcar צ'ילה)",
+   "usd_day": 6,
+   "verified": true,
+   "source": "memory 11.12",
+   "notes": "×2 נהגים נוספים"
+  },
+  {
+   "id": "deposit",
+   "name": "פיקדון באשראי",
+   "usd": 0,
+   "low": 800,
+   "high": 3000,
+   "verified": true,
+   "source": "Fox / memory",
+   "notes": "לא הוצאה, נחסם באשראי. צריך כרטיס עם מסגרת"
+  }
+ ],
+ "fuel": {
+  "chile_usd_l": {
+   "value": 1.35,
+   "verified": false,
+   "notes": "הערכה. קויאייקה הכי יקרה בצ'ילה (SERNAC). ירידה של 33.5 פסו ב-3.12"
+  },
+  "argentina_usd_l": {
+   "value": 1.2,
+   "verified": false,
+   "notes": "הערכה"
+  }
+ },
+ "transport": [
+  {
+   "id": "bus_ush_fte",
+   "name": "אוטובוס אושוואיה→קלפטה (דרך ריו גאייגוס, חוצה את צ'ילה פעמיים)",
+   "usd_pp": 80,
+   "low": 53,
+   "high": 110,
+   "hours": 17.5,
+   "verified": true,
+   "source": "https://www.rome2rio.com/s/Ushuaia/El-Calafate",
+   "notes": "Marga Taqsa. הכרטיס לפונטה ארנס 21.12 לא נדרש: ביטול עד 19.12 מחזיר 90%"
+  },
+  {
+   "id": "bus_fte_chalten",
+   "name": "אוטובוס קלפטה→צ'אלטן",
+   "usd_pp": 40,
+   "low": 29,
+   "high": 53,
+   "hours": 3,
+   "verified": true,
+   "source": "https://www.checkmybus.com/el-calafate-sc/el-chalten-sc",
+   "notes": "Taqsa, Chaltén Travel, Cal Tur"
+  },
+  {
+   "id": "bus_chalten_antiguos",
+   "name": "אוטובוס צ'אלטן→לוס אנטיגואוס (רוטה 40)",
+   "usd_pp": 112,
+   "hours": 11,
+   "verified": true,
+   "source": "bookaway via memory 11.12",
+   "notes": "Chaltén Travel, לא כל יום. לבדוק ימים"
+  },
+  {
+   "id": "ferry_chilechico_pax",
+   "name": "מעבורת צ'ילה צ'יקו→פוארטו איבניז (נוסע)",
+   "usd_pp": 3,
+   "hours": 2.5,
+   "verified": false,
+   "source": "תעריף 2019 CLP 2,300 (memory)",
+   "notes": "זולה! צריך להזמין מראש ב-barcazas.cl. עם רכב ~CLP 20,000 (2019)"
+  },
+  {
+   "id": "shuttle_ibanez_coy",
+   "name": "שאטל פוארטו איבניז→קויאייקה",
+   "usd_pp": 10,
+   "hours": 2,
+   "verified": false,
+   "source": "הערכה",
+   "notes": "מסונכרן עם המעבורת"
+  },
+  {
+   "id": "flight_bba_pmc",
+   "name": "טיסה בלמסדה→פוארטו מונט",
+   "usd_pp": 60,
+   "low": 41,
+   "verified": true,
+   "source": "Expedia via memory 11.12 (from ~$41)",
+   "notes": "Sky/LATAM. + מזוודה"
+  },
+  {
+   "id": "bus_pmc_pucon",
+   "name": "אוטובוס פוארטו מונט/ורס→פוקון",
+   "usd_pp": 20,
+   "hours": 5.5,
+   "verified": false,
+   "source": "הערכה",
+   "notes": ""
+  },
+  {
+   "id": "flight_fte_brc",
+   "name": "טיסה קלפטה→ברילוצ'ה",
+   "usd_pp": 120,
+   "verified": false,
+   "source": "הערכה",
+   "notes": "לבדוק ב-Kiwi לפני הזמנה"
+  },
+  {
+   "id": "bus_brc_pucon",
+   "name": "אוטובוס ברילוצ'ה/סן מרטין→פוקון",
+   "usd_pp": 45,
+   "verified": false,
+   "source": "הערכה",
+   "notes": ""
+  },
+  {
+   "id": "bus_local_aysen",
+   "name": "אוטובוסים מקומיים בקרטרה (כמה קטעים)",
+   "usd_pp": 70,
+   "verified": false,
+   "source": "טרנקילו-קויאייקה CLP 8,000 מסובסד 3 פעמים בשבוע (2025, memory)",
+   "notes": "תדירות נמוכה, תלוי בטרמפים"
+  }
+ ],
+ "lodging": [
+  {
+   "id": "wild",
+   "name": "קמפינג פראי",
+   "usd_night_pp": 0,
+   "verified": true,
+   "notes": "מותר ברוב השטחים הפתוחים בקרטרה, לא בפארקים ולא בשטח פרטי מגודר. להשאיר נקי, בלי מדורות"
+  },
+  {
+   "id": "camp",
+   "name": "קמפינג מסודר (מקלחת חמה, קוינצ'ו=מטבח מקורה)",
+   "usd_night_pp": 10,
+   "low": 7,
+   "high": 15,
+   "verified": false,
+   "notes": "הערכה. קוינצ'ו מושלם לבישול ולשבת"
+  },
+  {
+   "id": "hostel",
+   "name": "הוסטל / hospedaje",
+   "usd_night_pp": 22,
+   "low": 18,
+   "high": 30,
+   "verified": false,
+   "notes": "הערכה"
+  },
+  {
+   "id": "cabana",
+   "name": "קבינה ל-4 עם מטבח",
+   "usd_night_pp": 19,
+   "low": 15,
+   "high": 25,
+   "verified": false,
+   "notes": "הערכה ~75$ ללילה לקבינה. Hostal Los Álamos טרנקילו: 300$ ל-2 לילות ל-4 (Booking, memory)"
+  },
+  {
+   "id": "camper_bed",
+   "name": "ישנים בקמפר (בחניונים/קמפינג)",
+   "usd_night_pp": 3,
+   "verified": false,
+   "notes": "לפעמים משלמים קמפינג בשביל מקלחת"
+  },
+  {
+   "id": "hostel_fte_chalten",
+   "name": "הוסטל קלפטה/צ'אלטן (עונת שיא)",
+   "usd_night_pp": 30,
+   "low": 22,
+   "high": 40,
+   "verified": false,
+   "notes": "סילבסטר בצ'אלטן מתמלא, להזמין כבר"
+  }
+ ],
+ "gear": [
+  {
+   "id": "gear_buy",
+   "name": "לקנות: 2 אוהלים, 4 שקי שינה, מזרנים, גזייה (קויאייקה/קלפטה)",
+   "usd_pp": 140,
+   "verified": false,
+   "notes": "הערכה. אפשר למכור בסוף בקבוצות מטיילים"
+  },
+  {
+   "id": "gear_rent_chalten",
+   "name": "לשכור בצ'אלטן (Camping Center, Bajo Zero, Viento Oeste)",
+   "usd_pp_day": 6,
+   "verified": false,
+   "source": "https://elchalten.com/v4/en/mountain-equipment-rental-in-el-chalten.php",
+   "notes": "מחיר לא פורסם. טוב לטרק בצ'אלטן, לא לקרטרה (צריך להחזיר)"
+  },
+  {
+   "id": "gear_camper",
+   "name": "קמפר כולל מיטות, כלי מטבח וגזייה",
+   "usd_pp": 30,
+   "verified": false,
+   "notes": "צריך רק אוהל + שק לרביעי"
+  }
+ ],
+ "treks": [
+  {
+   "id": "t_torre",
+   "len": "1d",
+   "name": "לגונה טורה, צ'אלטן",
+   "km": 18,
+   "gain_m": 250,
+   "level": "קל-בינוני",
+   "usd_pp": 32,
+   "verified": true,
+   "notes": "הכי רגוע מול פיץ רוי/טורה. Los Glaciares 50,000 ARS ליום, רק כרטיס/QR"
+  },
+  {
+   "id": "t_tres",
+   "len": "1d",
+   "name": "לגונה דה לוס טרס, צ'אלטן",
+   "km": 21,
+   "gain_m": 750,
+   "level": "בינוני, הקילומטר האחרון קשה",
+   "usd_pp": 32,
+   "verified": true,
+   "notes": "האייקון. מי שלא רוצה עוצר במירדור לפני העלייה"
+  },
+  {
+   "id": "t_castillo_day",
+   "len": "1d",
+   "name": "לגונה סרו קסטיו",
+   "km": 16,
+   "gain_m": 1000,
+   "level": "קשה-בינוני",
+   "usd_pp": 25,
+   "verified": false,
+   "notes": "כניסה 08-11/12, ירידה עד 15:00 (tur.com). מחיר כניסה לא מאומת"
+  },
+  {
+   "id": "t_colgante",
+   "len": "1d",
+   "name": "קרחון תלוי קואלט + יער מכושף",
+   "km": 7,
+   "gain_m": 300,
+   "level": "קל",
+   "usd_pp": 15,
+   "verified": false,
+   "notes": "שלישי-ראשון 09:00-16:30, כניסה אחרונה 14:30, כרטיס מראש ב-pasesparques.cl"
+  },
+  {
+   "id": "t_exploradores_mirador",
+   "len": "1d",
+   "name": "תצפית קרחון אקספלורדורס",
+   "km": 3,
+   "gain_m": 200,
+   "level": "קל",
+   "usd_pp": 12,
+   "verified": false,
+   "notes": "שביל פרטי בתשלום, 1.5 שעות נסיעה מטרנקילו"
+  },
+  {
+   "id": "t_lagunas_altas",
+   "len": "1d",
+   "name": "לגונס אלטס, פארק פטגוניה",
+   "km": 23,
+   "gain_m": 700,
+   "level": "בינוני",
+   "usd_pp": 0,
+   "verified": false,
+   "notes": "יש גם שבילים קצרים יותר"
+  },
+  {
+   "id": "t_chalten_loop",
+   "len": "2-3d",
+   "name": "לופ צ'אלטן: טורה→פואינסנו→לוס טרס",
+   "km": 40,
+   "gain_m": 1100,
+   "level": "בינוני, מחולק רגוע",
+   "usd_pp": 70,
+   "verified": false,
+   "notes": "קמפינגים חינמיים בפארק, בלי מדריך. ציוד אפשר לשכור בצ'אלטן. כולל כניסה לכמה ימים"
+  },
+  {
+   "id": "t_patagonia_park",
+   "len": "2-3d",
+   "name": "פארק פטגוניה: לגונס אלטס + קמפינג West Winds",
+   "km": 30,
+   "gain_m": 900,
+   "level": "בינוני",
+   "usd_pp": 25,
+   "verified": false,
+   "notes": "רגוע ופחות תיירותי, גואנקו בכל מקום"
+  },
+  {
+   "id": "t_castillo_circuit",
+   "len": "4d",
+   "name": "סרקיט סרו קסטיו (לאס הורקטס→וייה סרו קסטיו)",
+   "km": 52,
+   "gain_m": 2500,
+   "level": "קשה",
+   "usd_pp": 90,
+   "verified": false,
+   "notes": "הכי יפה בקרטרה אבל קשה. כניסה CLP 30,000; CONAF רשם 'רק עם מדריך' ב-2026 - לוודא לפני. למי שפחות בכושר: לגונה ביום אחד"
+  },
+  {
+   "id": "t_jeinimeni_chacabuco",
+   "len": "4d",
+   "name": "ג'יינימני→עמק צ'קבוקו (Avilés)",
+   "km": 50,
+   "gain_m": 1500,
+   "level": "בינוני-קשה, מרוחק",
+   "usd_pp": 30,
+   "verified": false,
+   "notes": "שקט מאוד, חציות נחלים. צריך לוגיסטיקה להחזיר את הרכב"
+  }
+ ],
+ "extreme": [
+  {
+   "id": "x_marble",
+   "name": "מערות השיש בסירה (ריו טרנקילו)",
+   "usd_pp": 24,
+   "level": "קל",
+   "verified": true,
+   "source": "Civitatis via memory",
+   "notes": "1.5 שעות. בקיאק יותר מגניב ויקר"
+  },
+  {
+   "id": "x_baker",
+   "name": "ראפטינג ריו בייקר, פוארטו ברטרנד (Class III)",
+   "usd_pp": 34,
+   "level": "בינוני",
+   "verified": true,
+   "source": "https://www.civitatis.com/en/puerto-bertrand/rafting-baker-river",
+   "notes": "2.5 שעות, 6 ק\"מ. מים בצבע טורקיז"
+  },
+  {
+   "id": "x_futa",
+   "name": "ראפטינג פוטאלפו Bridge to Bridge",
+   "usd_pp": 113,
+   "level": "קשה, Class IV-V",
+   "verified": true,
+   "source": "https://www.expedia.com/things-to-do/half-day-futaleufu-river-best-rafting-experience.a44965989.activity-details",
+   "notes": "מהנהרות הכי טובים בעולם. 4.5 שעות. צריך כושר בינוני. יש גם קטעים קלים יותר"
+  },
+  {
+   "id": "x_futa_kayak",
+   "name": "שיעור קיאק בנהר אספולון, פוטאלפו",
+   "usd_pp": 73,
+   "level": "קל",
+   "verified": true,
+   "source": "https://civitatis.com/en/futaleufu/river-rafting",
+   "notes": "5 שעות"
+  },
+  {
+   "id": "x_exploradores_ice",
+   "name": "הליכה על קרחון אקספלורדורס",
+   "usd_pp": 165,
+   "level": "קשה, 11 שעות",
+   "verified": true,
+   "source": "https://www.nomades.com/en/puerto-rio-tranquilo/exploradores-glacier-ice-hike-id1273",
+   "notes": "CLP 170,000. ההצעה הזאת מסומנת 'לא פעילה' באתר - לחפש מפעיל אחר בטרנקילו"
+  },
+  {
+   "id": "x_puyuhuapi_hot",
+   "name": "מעיינות חמים פויוואפי / Termas",
+   "usd_pp": 30,
+   "level": "צ'יל",
+   "verified": false,
+   "notes": "הערכה"
+  },
+  {
+   "id": "x_horse",
+   "name": "רכיבת סוסים עם גאוצ'ו (צ'אלטן/סרו קסטיו)",
+   "usd_pp": 50,
+   "level": "קל",
+   "verified": false,
+   "notes": "הערכה"
+  },
+  {
+   "id": "x_moreno",
+   "name": "פריטו מורנו (כניסה + אוטובוס)",
+   "usd_pp": 70,
+   "level": "קל",
+   "verified": false,
+   "notes": "הערכה. מיני-טרקינג על הקרחון יקר בהרבה"
+  }
+ ],
+ "borders": [
+  {
+   "id": "b_antiguos",
+   "name": "לוס אנטיגואוס ↔ צ'ילה צ'יקו (Paso Río Jeinimeni)",
+   "notes": "הכי קל, סלול. ברגל או ברכב. 5 דקות מהכפרים"
+  },
+  {
+   "id": "b_roballos",
+   "name": "פאסו רובאיוס (קוקרן ↔ באחו קרקולס)",
+   "notes": "חצץ מרוחק, נוף מטורף דרך פארק פטגוניה. בדרך כלל פתוח בקיץ בשעות יום, לוודא בגנדרמריה"
+  },
+  {
+   "id": "b_futa",
+   "name": "פוטאלפו ↔ טרבלין/אסקל",
+   "notes": "קטן ושקט, מוביל לפארק לוס אלרסס"
+  },
+  {
+   "id": "b_mamuil",
+   "name": "מאמויל מלאל (ג'ונין/סן מרטין ↔ פוקון)",
+   "notes": "מעבר יפה מתחת להר לנין, יוצא ישר לפוקון"
+  },
+  {
+   "id": "b_huemules",
+   "name": "פאסו הואמולס/קויאייקה (בלמסדה ↔ ריו מאיו)",
+   "notes": "גיבוי"
+  }
+ ],
+ "local_agencies": [
+  {
+   "id": "emiaysen",
+   "name": "Emiaysen",
+   "town": "Coyhaique (מסירה גם בבלמסדה)",
+   "contact": "WhatsApp +56 9 3434 1909",
+   "source": "https://www.viajeroaustral.com/collections/rent-a-car-region-de-aysen",
+   "checked": "2026-12-13",
+   "cars": "Fiat Uno CLP 50k · Chevrolet Tracker / Baic X35 CLP 70k · RAM 1200 4x4 / Colorado 4x4 אוטו' דיזל CLP 90k (ליום)",
+   "notes": "one-way וארגנטינה לא כתוב, לשאול"
+  },
+  {
+   "id": "patagoniarent",
+   "name": "Patagonia Rent",
+   "town": "Balmaceda (שדה)",
+   "contact": "WhatsApp/טלפון +56 9 3930 3011 · info@patagoniarent.cl",
+   "source": "https://patagoniarent.cl/",
+   "checked": "2026-12-13",
+   "cars": "Jimny 5 דלתות, Crosstrek, Forester, Hilux, 4Runner, Xpander 7 מקומות",
+   "notes": "מחיר רק בהצעה"
+  },
+  {
+   "id": "ryd",
+   "name": "R&D Rent a Car",
+   "town": "Coyhaique + Balmaceda",
+   "contact": "WhatsApp +56 9 9775 0670 · reservas@rentacarryd.cl",
+   "source": "https://www.rentacarryd.cl/",
+   "checked": "2026-12-13",
+   "cars": "Crosstrek CLP 60k · RAV4 4x4 CLP 75k · Hilux/Fortuner CLP 95k",
+   "notes": "גיל מינימום 25, לא מתאים לכם"
+  },
+  {
+   "id": "shepherd",
+   "name": "The Shepherd Company",
+   "town": "Coyhaique + Balmaceda",
+   "contact": "דרך carretera-austral.cl",
+   "source": "https://carretera-austral.cl/producto/arriendo-de-camionetas-camper/",
+   "checked": "2026-12-13",
+   "cars": "פיקאפ 4x4 עם 1-2 אוהלי גג (ישנים 4), עד CLP 149k+IVA בעונה",
+   "notes": "מתירים ארגנטינה בהודעה מראש. כרגע מסומן 'לא זמין'"
+  },
+  {
+   "id": "salfa",
+   "name": "Salfa Rent",
+   "town": "Coyhaique",
+   "contact": "salfarent.cl",
+   "source": "https://www.salfarent.cl/detalle-sucursal?idCiudad=148",
+   "checked": "2026-12-13",
+   "cars": "רשת צ'יליאנית, פיקאפים",
+   "notes": "לא בדקתי מחירים"
+  }
+ ],
+ "campers_detail": [
+  {
+   "company": "Yeti Campers",
+   "model": "Nomad 4x4 (Hilux)",
+   "sleeps": "3 (+1 באוהל)",
+   "pickup": "Coyhaique / Puerto Varas / Punta Arenas",
+   "price": "Dec-Feb CLP 270k/יום (10-14 ימים), 240k (15+)",
+   "oneway": "Coyhaique↔Puerto Varas CLP 500k, Coyhaique↔Punta Arenas 500k, PA↔PV 750k",
+   "argentina": "CLP 200k + 25k ליום בארגנטינה",
+   "extras": "ביטוח שמשה+צמיגים CLP 290k (מומלץ לקרטרה)",
+   "age": "לא כתוב",
+   "source": "https://yeticampers.com/nomad-camper/",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "Wicked South America",
+   "model": "Big Nomade 4x4 / Expedition 4x4 (Hilux)",
+   "sleeps": "4",
+   "pickup": "Punta Arenas / Puerto Varas / Santiago / Calama (Natales לפי בקשה)",
+   "price": "מ-108€ ליום, ינואר רק בהצעה",
+   "oneway": "בהצעה נפרדת; בלוג: ~500$ סנטיאגו→פונטה ארנס",
+   "argentina": "בלוג: ~100$ אישור + ביטוח",
+   "extras": "",
+   "age": "21+, רישיון 3 שנים לפחות",
+   "source": "https://wickedsouthamerica.com/campers/big-nomade/",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "Andes Campers",
+   "model": "Nomad / Partner (אוטומט) / Premium",
+   "sleeps": "4 / 4 / 5",
+   "pickup": "מסירה ב-Coyhaique, Punta Arenas, Puerto Montt ועוד",
+   "price": "רק בהצעה",
+   "oneway": "יש, מחיר בהצעה",
+   "argentina": "באישור מראש, מטפלים בניירת",
+   "extras": "",
+   "age": "21+ בטופס",
+   "source": "https://www.cooldrive-nomad.com/en/camper-rental/chile/andes-campers-cl",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "The Shepherd Company",
+   "model": "פיקאפ 4x4 + 2 אוהלי גג",
+   "sleeps": "4",
+   "pickup": "Coyhaique / Balmaceda",
+   "price": "עד CLP 149k+IVA ליום בעונה",
+   "oneway": "לא כתוב",
+   "argentina": "מותר בהודעה מראש",
+   "extras": "",
+   "age": "לא כתוב",
+   "source": "https://carretera-austral.cl/producto/arriendo-de-camionetas-camper/",
+   "checked": "2026-12-13",
+   "notes": "המודעה מסומנת לא זמינה"
+  },
+  {
+   "company": "Uozi Campers",
+   "model": "Puma / Puma Plus / Condor",
+   "sleeps": "2-3",
+   "pickup": "Coyhaique / Puerto Varas / Punta Arenas / Santiago",
+   "price": "לא פורסם",
+   "oneway": "יש מבצעי relocation",
+   "argentina": "אפשרי",
+   "extras": "",
+   "age": "לא כתוב",
+   "source": "https://uozicampers.com/",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "Holiday Rent",
+   "model": "Patagonia Double Cab ועוד",
+   "sleeps": "2-3",
+   "pickup": "Punta Arenas / Santiago, one-way ל-Balmaceda ו-Puerto Montt",
+   "price": "117-259€ ליום כולל ביטוח",
+   "oneway": "לפי מרחק",
+   "argentina": "ניירת וביטוח בהזמנה",
+   "extras": "השתתפות עצמית 2,100€",
+   "age": "לא כתוב",
+   "source": "https://www.holidayrent.cl/english/",
+   "checked": "2026-12-13"
+  },
+  {
+   "company": "קמפרים בקלפטה (Motor Home Time, Ruta Sur, Like)",
+   "model": "קמפרוואן / מוטורהום עד 6",
+   "sleeps": "2-6",
+   "pickup": "El Calafate",
+   "price": "ינואר מ-225$ ליום, חציון 422$",
+   "oneway": "אושוואיה כן; פוארטו מונט לא מוזכר",
+   "argentina": "באישור החברה",
+   "extras": "",
+   "age": "לפי חברה",
+   "source": "https://www.cooldrive-nomad.com/en/camper-rental/argentina/el-calafate",
+   "checked": "2026-12-12"
+  }
+ ],
+ "quotes": [
+  {
+   "what": "Hertz Puerto Montt airport, Corolla Cross, 4-24.1.2027, age 22, round trip",
+   "total_usd": 1560.33,
+   "per_day": 52,
+   "checked": "2026-12-13",
+   "source": "Hertz connector",
+   "notes": "pay later, ביטול חינם. כולל מיסים ועמלות 468$+219$+249$"
+  },
+  {
+   "what": "Hertz El Calafate airport 23.12-21.1, age 22",
+   "total_usd": null,
+   "checked": "2026-12-13",
+   "source": "Hertz connector",
+   "notes": "יש Amarok / Nissan Frontier 4x4 / Corolla Cross אבל בלי מחיר אונליין. 24.12 הסניף סגור. אין Hertz בבלמסדה/קויאייקה בכלי"
+  },
+  {
+   "what": "Tripadvisor El Chaltén 29.12-3.1, 4 adults",
+   "options": [
+    {
+     "name": "La Comarca",
+     "usd": 704,
+     "rating": 3.9
+    },
+    {
+     "name": "Los Viajeros",
+     "usd": 907,
+     "rating": 3.6
+    }
+   ],
+   "checked": "2026-12-13",
+   "notes": "רק 2 עם זמינות מתוך 10! להזמין מהר"
+  },
+  {
+   "what": "Tripadvisor Río Tranquilo 8-10.1, 4 adults",
+   "options": [
+    {
+     "name": "Cabañas Río Exploradores",
+     "usd": 591,
+     "rating": 3.6
+    }
+   ],
+   "checked": "2026-12-13"
+  }
+ ],
+ "climate": {
+  "Coyhaique_jan": "נורמה 8°-20°. ינואר 2026 בפועל: מ-2°- עד 33°",
+  "source": "AccuWeather",
+  "checked": "2026-12-13",
+  "gear_note": "שק שינה לנוחות ~0°"
+ }
+}
